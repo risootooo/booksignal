@@ -1,0 +1,20 @@
+
+=== BTCUSDT — live depth snapshot ===
+mid 46,506.90 | spread 0.00 bps | microprice dev -0.00 bps
+    band     bid $M     ask $M  imbalance
+±  0.1%       1.38       1.44      -0.02
+±  0.5%       6.47       6.76      -0.02
+±  1.0%       8.30      10.66      -0.12
+±  2.0%       8.30      10.66      -0.12
+components: spread=0.00, imbalance=0.12, thinness=0.68, microprice=0.00, slope_asymmetry=0.17
+LSS 22.6/100: MODERATE — book is serviceable but not deep on both sides. Book within ±2% is ask-heavy (imbalance -0.12), spread 0.00 bps, ±2% depth $19.0M.
+
+=== ETHUSDT — live depth snapshot ===
+mid 1,451.51 | spread 0.07 bps | microprice dev -0.01 bps
+    band     bid $M     ask $M  imbalance
+±  0.1%       1.52       1.53      -0.00
+±  0.5%       6.51       5.67      +0.07
+±  1.0%       7.56       6.96      +0.04
+±  2.0%       8.28       7.17      +0.07
+components: spread=0.01, imbalance=0.07, thinness=0.38, microprice=0.01, slope_asymmetry=0.09
+LSS 13.0/100: CALM — deep, balanced book; liquidity looks healthy. Book within ±2% is balanced (imbalance +0.07), spread 0.07 bps, ±2% depth $15.4M.
